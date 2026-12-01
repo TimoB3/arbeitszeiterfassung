@@ -31,7 +31,7 @@ function netMinutes(day) {
   if (s === null || e === null) return null;
   let dur = e - s;
   if (dur <= 0) dur += 1440; // Ende nach Mitternacht
-  const pause = dur > 540 ? 45 : dur > 360 ? 30 : 0; // >9h: 45, >6h: 30, sonst 0
+  const pause = dur > 540 ? 45 : dur > 240 ? 30 : 0; // >9h: 45, >4h: 30, sonst 0
   return Math.max(0, dur - pause);
 }
 const fmt = m => Math.floor(m / 60) + ' Std. ' + pad(m % 60) + ' Min. (' + fmtH(m) + ')';

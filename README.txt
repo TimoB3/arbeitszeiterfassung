@@ -1,4 +1,4 @@
-ARBEITSZEITERFASSUNG (PWA) - Version 3.0
+ARBEITSZEITERFASSUNG (PWA) - Version 3.1
 
 Neu in 2.1: Automatische Wochenend-Kennzeichnung im PDF
 - Samstage erscheinen im PDF automatisch als "SAMSTAG", Sonntage als "SONNTAG".
@@ -57,3 +57,6 @@ Tipp im Druckdialog: "Kopf- und Fußzeilen" aus und Skalierung 100 % ("Tatsächl
 - Sollstunden: Jeder Wochentag zählt 8 h; Samstag/Sonntag 0 h.
 - Hat ein Wochentag eine Anmerkung, erscheint hinter der Anmerkung das Feld "Sollstunden an diesem Tag". Dort trägst du den Sollwert selbst ein (z. B. 0, 4,5 oder 8). Leer = 0 h.
 - Die Summe der Sollstunden steht in der App und im PDF in der letzten Zeile (rechts neben den Gesamtstunden). Einzelne Sollwerte erscheinen nicht im PDF.
+
+Änderungen 3.1:
+- Pausenabzug: bis 4 Std. keine Pause; über 4 Std. bis 9 Std. 30 Min; über 9 Std. 45 Min (genau 4 Std. = 0 Min, genau 9 Std. = 30 Min).
